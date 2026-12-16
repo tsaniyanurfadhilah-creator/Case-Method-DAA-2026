@@ -1,4 +1,4 @@
-# Case-Method-DAA-2026
+# Case Method UAS DAA
 
 Kode program jawaban ujian case method mata kuliah Desain dan Analisis Algoritma
 
