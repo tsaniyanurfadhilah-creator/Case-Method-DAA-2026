@@ -38,7 +38,3 @@ python3 soal4.py data-center-connectivity
 | 3 | Rute S-A-C-E-T, 18 menit. UCS mengekspansi 6 simpul dan A* 4 simpul |
 | 4 | Total biaya 29,21 dengan sisi A-B, D-E, A-D, dan A-C. Runut-balik membangkitkan 13 simpul, Kruskal memeriksa 4 sisi |
 
-## Catatan
-
-- Data biaya pada Soal 4 adalah data simulasi dari proyek tim, bukan hasil pengukuran.
-- Kode disusun dengan bantuan asisten AI (Claude). Log penggunaannya ada di lampiran PDF jawaban.
